@@ -7,8 +7,8 @@ import * as GaussianSplats3D from '@mkkellogg/gaussian-splats-3d';
 // CONFIGURATION: MODEL PATHS
 // ============================================================
 // ⚠️ IMPORTANT: User will modify these paths according to their models
-const SPLAT_MODEL_PATH = '/models/splat-model.ksplat';  // ← Change to your .ksplat or .ply model
-const GLTF_MODEL_PATH = '/models/model.glb';            // ← Change to your .glb model
+const SPLAT_MODEL_PATH = '/models/modeloSplat1.ksplat';
+const GLTF_MODEL_PATH = '/models/modeloglb1.glb';
 
 // ============================================================
 // DOM ELEMENTS
