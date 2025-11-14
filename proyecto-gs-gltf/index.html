@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaussian Splatting + glTF Viewer</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Main 3D viewer container -->
+  <div id="viewer-container"></div>
+
+  <!-- Information panel -->
+  <div id="info-panel">
+    <h1>🎨 GS + glTF Viewer</h1>
+    <p id="status">Loading scene...</p>
+    <div id="controls-info">
+      <strong>Controls:</strong><br>
+      🖱️ Left click + drag: Rotate<br>
+      🖱️ Wheel: Zoom<br>
+      🖱️ Right click + drag: Pan
+    </div>
+  </div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Loading 3D models...</p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
