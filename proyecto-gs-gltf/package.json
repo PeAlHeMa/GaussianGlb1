@@ -1,0 +1,18 @@
+{
+  "name": "gaussian-splatting-gltf-viewer",
+  "version": "1.0.0",
+  "description": "Web viewer for Gaussian Splatting with integrated glTF/GLB models",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "@mkkellogg/gaussian-splats-3d": "^0.4.7"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
